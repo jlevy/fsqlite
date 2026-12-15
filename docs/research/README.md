@@ -41,6 +41,15 @@ assessment checks the current alpha against the complete design review.
 It gives schema lifecycle rules, local performance measurements, severity, adoption
 guidance, and reconsideration triggers.
 
+The
+[Flock-Free Local SQLite and Hybrid Blob Storage](research-2026-12-15-flock-free-local-sqlite-and-hybrid-blobs.md)
+research brief gives a reusable architecture for multi-process local-first applications
+that need fast, server-free SQLite without `flock`: local WAL with `BEGIN IMMEDIATE`,
+three-tier data placement (flat JSON vs.
+compact SQLite vs.
+plain/CAS blobs), coarse `mkdir` locks with instant same-host dead-PID
+recovery, and cloud-agent NFS `$HOME` handling.
+
 Two source evidence records complement those reports:
 
 - [Upstream Source Confirmations](../upstream-source-confirmations.md) records pinned
